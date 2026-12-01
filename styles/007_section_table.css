@@ -1,0 +1,20 @@
+.main-table {
+    background-color: var(--c-light-gray);
+    .section-table {
+        max-width: 1024px;
+    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    
+        text-align: center;
+        margin-inline: auto;
+        padding-block: 80px;
+    
+        table {
+            img {
+                width: 85px;
+            }
+        }
+    }
+}

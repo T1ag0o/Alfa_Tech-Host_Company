@@ -1,13 +1,16 @@
 header {
     background-color: var(--c-main-brand);
-    height: 100vh;
+    height: 80vh;
+
+    padding-block: 180px;
 
 
-
-    & div {
+    & #container-header {
         display: flex;
         align-items: center;
         justify-content: center;
+        gap: 10px;
+        flex-direction: row;
 
 
         max-width: var(--s-1024);
@@ -16,10 +19,22 @@ header {
         & div {
             display: flex;
             flex-direction: column;
+            gap: 20px;
             & h2 {
                 color: var(--c-background);
                 font-size: 40px;
+                font-weight: 600;
+                line-height: 45px;
             }
+
+            & p {
+                color: var(--c-background);
+                font-size: 1.2rem;
+            }
+        }
+
+        & img {
+            padding: 0;
         }
     }
 }
