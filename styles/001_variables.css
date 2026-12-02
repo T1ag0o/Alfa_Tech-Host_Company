@@ -5,11 +5,13 @@
     /* Colors */
     --c-background: #fff;
     --c-light-gray: #f1f3f7;
-    --c-light-gray-details: #f6f6f6;
+    --c-light-gray-details: #faf8f8;
     --c-secondary-text: #a89f9f;
     --c-dark-bar: #233032;
     --c-main-brand: #2f86d6;
-    --c-small-details: #a8a4a4;
+    --c-footer: #65a8e7;
+    --c-small-details: #e7e4e4;
+    --c-line-table: #e7e2e2;
     --c-blur-table: rgba(47, 134, 214, 1);
 
     /* Sizes */

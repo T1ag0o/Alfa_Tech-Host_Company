@@ -1,0 +1,57 @@
+footer {
+    padding-top: 80px;
+
+    & .img-logo {
+        max-width: 320px;
+        display: flex;
+        gap: 20px;
+        align-items: center;
+
+        margin: 0 auto;
+
+        & h1 {
+            font-size: 1.7rem;
+            font-weight: 700;
+        }
+
+        & p {
+            color: var(--c-main-brand);
+            font-weight: 500;
+        }
+
+        & img {
+            width: 80px;
+        }
+    }
+
+    & .footer-info {
+        max-width: 1024px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+
+        text-align: center;
+        margin: 0 auto;
+
+        margin-top: 45px;
+    }
+
+    & .footer-dev {
+        background-color: var(--c-footer);
+        text-align: center;
+        font-weight: 600;
+        margin-top: 80px;
+
+        padding-block: 22px;
+        color: var(--c-background);
+
+        & a {
+            color: var(--c-dark-bar);
+            margin-left: 5px;
+            text-decoration: none;
+        }
+    }
+
+}

@@ -1,19 +1,115 @@
 .main-table {
     background-color: var(--c-light-gray);
+
     .section-table {
         max-width: 1024px;
-    
+
         display: flex;
         flex-direction: column;
         align-items: center;
-    
+        gap: 50px;
+
         text-align: center;
         margin-inline: auto;
         padding-block: 80px;
-    
+
         table {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            width: 100%;
+
+            box-shadow: 1px -2px 20px 2px rgba(0, 0, 0, 0.7);
+            -webkit-box-shadow: 1px -2px 20px 2px rgba(47, 134, 214, 1);
+
+            & th,
+            td {
+                padding: 15px 20px;
+                font-size: 1.3rem;
+                border: 1px solid var(--c-small-details);
+            }
+
+            & th {
+                font-weight: 500;
+            }
+
+            & .table-subtitle {
+                font-size: 1rem;
+                color: rgb(88, 88, 88);
+            }
+
             img {
                 width: 85px;
+            }
+
+            & tbody tr:nth-child(even) {
+                background-color: var(--c-line-table);
+            }
+
+            & thead:first-child th {
+                border-bottom: none;
+            }
+
+            & thead tr:last-child th {
+                border-top: none;
+            }
+
+            & .doted-table::before {
+                content: "";
+                display: inline-block;
+                width: 14px;
+                height: 14px;
+                border-radius: 50%;
+                /* makes it a circle */
+                background-color: #2f7fd8;
+                /* blue */
+                vertical-align: middle;
+            }
+        }
+
+        & h2 {
+            font-size: 2rem;
+            font-weight: 600;
+
+            & span {
+                color: var(--c-main-brand);
+            }
+        }
+
+        & .table-cost {
+
+            box-shadow: none;
+
+            font-size: 0.7rem;
+
+            & thead {
+                & p {
+                    font-size: 0.9rem;
+                    color: rgb(83, 83, 83);
+                }
+
+                & .non-cell {
+                    border-left: none;
+                    border-right: none;
+                }
+            }
+
+            & th,
+            td {
+                padding: 15px 20px;
+                font-size: 0.9rem;
+                border: 1px solid var(--c-background);
+            }
+
+            & tbody {
+                & th {
+                    background-color: var(--c-small-details);
+                }
+            }
+
+            & tbody tr:nth-child(even) {
+                background-color: inherit;
             }
         }
     }
