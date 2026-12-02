@@ -45,9 +45,6 @@ Present the company and its services, and show the pricing plans so visitors can
 | `rgba(47, 134, 214, 1)`| Blue glow (`box-shadow`) around the pricing cards  |
 
 
-### Sizes
-
-> To be defined. Suggested: use `rem` units and save them as CSS variables.
 
 ## 5. Page Structure
 
